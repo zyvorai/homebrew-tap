@@ -5,7 +5,7 @@
 # Version and sha256 are filled in by scripts/update-homebrew.sh when a release is published.
 cask "macora" do
   version "0.5.1"
-  sha256 "55bb5527d48aa732f590c5cd5716cc913de0a4a75323e4d7be0100dd5f72ecb8"
+  sha256 "fcadb6836c2bfb4913786b2f378ca8408f92ee2041e6aa0c711e173bc911d2bd"
 
   url "https://github.com/zyvorai/zyvor-macora/releases/download/v#{version}/Macora-#{version}.dmg"
   name "MACORA"
