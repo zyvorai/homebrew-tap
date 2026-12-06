@@ -3,8 +3,8 @@
 
 # Notarized Zyvor Capture from github.com/zyvorai/capture releases.
 cask "zyvor-capture" do
-  version "0.6.1"
-  sha256  "280c35301d2f81101895702db0558de9215bbab349aa09fa239fdd88d87f7caf"
+  version "0.6.2"
+  sha256  "bde3a3090b16ccf971a20670cebca77fc9b85cc30758988c6bd69c6d9bdab766"
 
   url "https://github.com/zyvorai/capture/releases/download/v#{version}/ZyvorCapture-#{version}.dmg"
   name "Zyvor Capture"
