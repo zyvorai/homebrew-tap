@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 cask "gryvia" do
-  version "0.5.2"
-  sha256  "a1e406d73bffd4492f4876f577b498ffc4bb0a1a26b46d71775ae06dd4d8251d"
+  version "0.5.3"
+  sha256  "05eb52d19a3d3dfbd735b67dbe1f5760d72da64f05e46d7bab09a779dd0a8b42"
 
   url "https://github.com/zyvorai/gryvia-apple/releases/download/v#{version}/Gryvia-#{version}.dmg"
   name "Gryvia"
