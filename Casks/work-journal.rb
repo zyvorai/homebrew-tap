@@ -3,8 +3,8 @@
 
 # Notarized Work Journal 0.1.1 from github.com/zyvorai/work-journal releases.
 cask "work-journal" do
-  version "0.1.1"
-  sha256  "cc71cf0a9fcb1d184faec85e3d912e3d4a444675e35f1388909453c6b8488c69"
+  version "0.1.2"
+  sha256  "2f71d43fe1d6a68ce0b196ea5ce00401fb64431d34f17c60838954397e79c3aa"
 
   url "https://github.com/zyvorai/work-journal/releases/download/v#{version}/WorkJournal-#{version}.dmg"
   name "Work Journal"

@@ -1,10 +1,10 @@
 # Copyright 2026 Zyvor AI Labs · https://zyvor.dev
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
-# Notarized ClipSense 0.2.0 from github.com/zyvorai/clipsense releases.
+# Notarized ClipSense from github.com/zyvorai/clipsense releases.
 cask "clipsense" do
-  version "0.3.0"
-  sha256  "993df533103adb9deac6dd9d5d3b6a86a7107166b2729c67561b6c87fcd6fb14"
+  version "0.3.1"
+  sha256  "459d48f513a023f0ea0b644b9f5496a4a245ce813a8a7fdb9b737413b17e0fe1"
 
   url "https://github.com/zyvorai/clipsense/releases/download/v#{version}/ClipSense-#{version}.dmg"
   name "ClipSense"
