@@ -3,8 +3,8 @@
 
 # Homebrew cask: Agent Sandboxes.app (menu-bar app).
 cask "agent-sandboxes" do
-  version "0.1.0"
-  sha256 "c94f5f9c200c9d471b93fb1a8714fa0f93c31f72995e3fd2e0534cb9ea25cff0"
+  version "0.6.1"
+  sha256 "8609f6bb8b92ce168011aa7495f4b3de7815c36c7aafcb535d371ab36c105c03"
 
   url "https://github.com/zyvorai/agent-sandboxes/releases/download/v#{version}/Agent-Sandboxes-#{version}.dmg"
   name "Agent Sandboxes"

@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 cask "teryon" do
-  version "0.24.0"
-  sha256  "5e4c2decf4034ffa4e44c0120fc92dbff41c35175a64cc0afd2f815467079fac"
+  version "0.25.0"
+  sha256  "14aa8e5490b49dd5672feca10e5589a51d1ff7712a26234e64fe21942352aef7"
 
   url "https://github.com/zyvorai/teryon/releases/download/v#{version}/TERYON-#{version}.dmg"
   name "TERYON"
