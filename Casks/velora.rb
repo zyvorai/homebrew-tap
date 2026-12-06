@@ -28,6 +28,8 @@ cask "velora" do
   ]
 
   caveats <<~EOS
+    Velora 0.7.0 is ad-hoc signed and not notarized. The first time, right-click
+    Velora in Applications and choose Open.
     Velora Pro: ₹7,299 / Mac / year (~US$86).
     Buy:
       Razorpay: https://rzp.io/rzp/cjooj55V
