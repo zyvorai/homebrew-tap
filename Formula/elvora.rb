@@ -5,9 +5,9 @@
 class Elvora < Formula
   desc "Apple infrastructure cloud: fleet agent, CLI and FluxVM runner"
   homepage "https://zyvorai.github.io/elvora/"
-  url "https://github.com/zyvorai/elvora/releases/download/v0.5.0/elvora-darwin-arm64.tar.gz"
-  version "0.5.0"
-  sha256 "7605cf9a07171e41fcc85d518a0d2eb07aa5cd69b45754c15458dc64114385fc"
+  url "https://github.com/zyvorai/elvora/releases/download/v0.6.1/elvora-darwin-arm64.tar.gz"
+  version "0.6.1"
+  sha256 "eb6367b7aba8ee6d64979a90a15b595b8e82e2d3da5b13e57fcf04a404d439f7"
   license :cannot_represent
 
   depends_on arch: :arm64
