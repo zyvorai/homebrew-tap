@@ -3,8 +3,8 @@
 
 # Notarized ClipSense 0.2.0 from github.com/zyvorai/clipsense releases.
 cask "clipsense" do
-  version "0.2.0"
-  sha256  "9e7fcf271e334ab4699e8ccc806ca9d805099927c0db25fd7c970c1c5fee3980"
+  version "0.3.0"
+  sha256  "993df533103adb9deac6dd9d5d3b6a86a7107166b2729c67561b6c87fcd6fb14"
 
   url "https://github.com/zyvorai/clipsense/releases/download/v#{version}/ClipSense-#{version}.dmg"
   name "ClipSense"
