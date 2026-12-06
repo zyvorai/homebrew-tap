@@ -1,10 +1,10 @@
 # Copyright 2026 Zyvor AI Labs · https://zyvor.dev
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
-# Homebrew cask: Velora.app (signed/notarized DMG from zyvorai/velora releases).
+# Homebrew cask: Velora.app (ad-hoc signed, not notarized DMG from zyvorai/velora releases).
 cask "velora" do
-  version "0.6.1"
-  sha256 "d5792f404a0cdae39bbf04f8ad02a022da4315a21d84636ec21c860d7171e816"
+  version "0.7.0"
+  sha256 "4c7d25f3bb192e8c353772203775fe36e9dc7a3ed77d872df92a890b39fe82bb"
 
   url "https://github.com/zyvorai/velora/releases/download/v#{version}/Velora-#{version}.dmg"
   name "Velora"
