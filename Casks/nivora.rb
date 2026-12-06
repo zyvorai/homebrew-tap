@@ -1,10 +1,10 @@
 # Copyright 2026 Zyvor AI Labs · https://zyvor.dev
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
-# Notarized Nivora 0.5.4 from github.com/zyvorai/nivora releases.
+# Notarized Nivora 0.5.5 from github.com/zyvorai/nivora releases.
 cask "nivora" do
-  version "0.5.4"
-  sha256  "6765d67f2dae19259b66f6c0e18f7f88db9f0d05be5c9aae2fb5134e2fc49440"
+  version "0.5.5"
+  sha256  "195de661c6af5588e83a9a884ea69f15273811f5b4186698c1861ee66410ea6a"
 
   url "https://github.com/zyvorai/nivora/releases/download/v#{version}/Nivora-#{version}.dmg"
   name "Nivora"
