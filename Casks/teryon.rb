@@ -10,6 +10,11 @@ cask "teryon" do
   desc "Persistent remote shells over OpenSSH with a native desktop app"
   homepage "https://zyvorai.github.io/teryon/"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on arch: :arm64
   depends_on :macos
 
