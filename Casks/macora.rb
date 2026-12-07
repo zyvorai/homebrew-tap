@@ -4,8 +4,8 @@
 # Homebrew cask: MACORA.app (signed and notarized by Apple) plus the macora CLI on PATH. Lives in zyvorai/homebrew-tap.
 # Version and sha256 are filled in by scripts/update-homebrew.sh when a release is published.
 cask "macora" do
-  version "0.5.1"
-  sha256 "fcadb6836c2bfb4913786b2f378ca8408f92ee2041e6aa0c711e173bc911d2bd"
+  version "0.5.2"
+  sha256 "0e359525c796b112be42c2bff66798cb07c63ab3ee473a22c59f5bc22d57cb57"
 
   url "https://github.com/zyvorai/zyvor-macora/releases/download/v#{version}/Macora-#{version}.dmg"
   name "MACORA"
