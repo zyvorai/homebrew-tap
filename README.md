@@ -14,22 +14,14 @@ Licences for paid products are sold via Razorpay. The invoice is your proof of l
 
 ## Formulae
 
-### FluxVM — Linux VMs on Apple silicon with Virtualization.framework
+### FluxVM — no longer distributed through Homebrew
 
-```bash
-brew install zyvorai/tap/fluxvm
-fluxctl run                   # a throwaway Debian VM and a shell
-brew services start fluxvm    # the daemon, API on 127.0.0.1:7788
-```
+The `fluxvm` formula and the prebuilt macOS packages were withdrawn after FluxVM 0.4.21, so `brew install zyvorai/tap/fluxvm` no longer works. On a Mac, use one of these instead:
 
-**What it installs:** `fluxctl`, the signed `fluxvm-vz-runner`, `fluxvm-vz-switch`, `fluxvm-blockd` and `fluxvm-usernet` (prebuilt, ~20 MB).
+- **Build from source:** follow the [quickstart on a Mac](https://github.com/zyvorai/zyvor-fluxvm#quickstart-on-a-mac).
+- **FluxVM for Mac:** a signed and notarized menu-bar app with a 30-day trial. [Version 0.1.0](https://github.com/zyvorai/zyvor-fluxvm/releases/tag/mac-v0.1.0) bundles engine 0.4.21 and needs macOS 27 or later.
 
-| | |
-|---|---|
-| **Version** | 0.4.19 |
-| **macOS** | 14 Sonoma or later |
-| **Arch** | Apple Silicon only |
-| **Releases** | https://github.com/zyvorai/zyvor-fluxvm/releases |
+Already installed with Homebrew? That install gets no more updates. [Install on a Mac with Homebrew](https://github.com/zyvorai/zyvor-fluxvm/blob/main/docs/install-macos.md) is kept as a reference for it.
 
 ---
 
