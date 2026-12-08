@@ -129,39 +129,6 @@ Paid product (Personal and business plans). Prices: https://zyvor.dev/pricing. S
 
 ---
 
-### ZySign — macOS DSC Toolkit for MCA21 V3
-
-> Sign MCA21 V3 eForms directly from your Mac using a USB DSC token — no eMudhra emBridge required.
-
-```bash
-brew install --cask zyvorai/tap/zysign
-```
-
-**What it installs:** `ZySign.app` dragged to `/Applications` (DMG install, ~89 MB).
-
-| | |
-|---|---|
-| **Version** | 3.2.1 |
-| **macOS** | 13 Ventura or later |
-| **Arch** | Apple Silicon + Intel |
-| **Homepage** | https://zyvor.dev/zysign |
-| **Releases** | https://github.com/zyvorai/zysign/releases |
-
-#### Uninstall
-
-```bash
-brew uninstall --cask zyvorai/tap/zysign
-```
-
-Removes `ZySign.app`. To also remove data files:
-
-```bash
-rm -rf ~/Library/Application\ Support/com.zyvor.zysign
-rm -f  ~/Library/Preferences/com.zyvor.zysign.plist
-```
-
----
-
 ### Nivora — Mac-native application and network intelligence
 
 > See which apps talk to what, through which network. Observe-first, local-first.
