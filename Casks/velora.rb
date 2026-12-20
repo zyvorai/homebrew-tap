@@ -3,8 +3,8 @@
 
 # Homebrew cask: Velora.app (signed/notarized DMG from zyvorai/velora releases).
 cask "velora" do
-  version "0.7.0"
-  sha256 "0f59a95e271927b72a2e3428cdb76fe7eb0350b6fd72f704312e99dde5905ac8"
+  version "0.8.0"
+  sha256 "dc82bb907bf78da751932801a391fed946e832b5a5b16dd318957451868b1fab"
 
   url "https://github.com/zyvorai/velora/releases/download/v#{version}/Velora-#{version}.dmg"
   name "Velora"
