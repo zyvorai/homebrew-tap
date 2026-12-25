@@ -47,9 +47,15 @@ Each app has its own licence, price and trial terms; see its project page. Insta
 
 ## Licence
 
-**Free, with no order** ([Zyvor Homebrew Tap Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-This tap (the formula and cask definitions) is under the Zyvor Production Licence v2.0, see [LICENSE](LICENSE). The software each entry installs has its own licence. Under the [Free Use Addendum](FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+This tap (the formula and cask definitions) is covered by this licence; the software each entry installs has its own licence.
 
 ## Issues
 
