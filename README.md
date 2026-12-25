@@ -8,6 +8,8 @@
 
 </div>
 
+**One tap for the Zyvor apps and tools on your Mac.**
+
 ## Quickstart
 
 ```bash
