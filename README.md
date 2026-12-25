@@ -30,13 +30,11 @@ Pick any package from the table. All are for Apple silicon.
 | [MACORA](https://zyvorai.github.io/zyvor-macora/) | `brew install --cask zyvorai/tap/macora` | Explains your Mac's network and diagnoses why it is slow. | 14 or later |
 | [MACORA CLI](https://zyvorai.github.io/zyvor-macora/) | `brew install zyvorai/tap/macora` | The `macora` command line tool alone. | 14 or later |
 | [Nivora](https://zyvorai.github.io/nivora/) | `brew install --cask zyvorai/tap/nivora` | Shows which app talks to what, over which network. | 15 or later |
-| [Port Dashboard](https://zyvorai.github.io/port-dashboard/) | `brew install --cask zyvorai/tap/port-dashboard` | Lists listening ports and safely stops their processes. See the note below. | 27 or later |
+| [Port Dashboard](https://zyvorai.github.io/port-dashboard/) | `brew install --cask zyvorai/tap/port-dashboard` | Lists listening ports and safely stops their processes. | 27 or later |
 | [TERYON](https://zyvorai.github.io/teryon/) | `brew install --cask zyvorai/tap/teryon` | Persistent remote shells over OpenSSH. | See project page |
 | [Velora](https://zyvorai.github.io/velora/) | `brew install --cask zyvorai/tap/velora` | VMs, MLX models and Kubernetes on your Mac. | 26 or later |
 | [Work Journal](https://zyvorai.github.io/work-journal/) | `brew install --cask zyvorai/tap/work-journal` | On-device work log of app time and file activity. | 27 or later |
 | [Zyvor Capture](https://zyvorai.github.io/capture/) | `brew install --cask zyvorai/tap/zyvor-capture` | Screen recorder, screenshot and video editor. | 27 or later |
-
-**Port Dashboard:** the cask's checksum does not match the file on the 1.0.0 release, so `brew install` fails for now. Download it from its [releases page](https://github.com/zyvorai/port-dashboard/releases/latest) instead.
 
 Each app has its own licence, price and trial terms; see its project page. Installing through this tap does not grant a licence to the software.
 
