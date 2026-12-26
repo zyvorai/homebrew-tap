@@ -5,8 +5,8 @@
 # Lives in zyvorai/homebrew-tap.
 # Version and sha256 are filled in by scripts/update-homebrew.sh when a release is published.
 cask "macora" do
-  version "0.6.0"
-  sha256 "904c0eb00a1eb4c9589d1fb153ddaa38985105f29f05f1a1eedb65428be3ab81"
+  version "0.7.0"
+  sha256 "465d9f7acdf6b2e21a6f163cc66d5ba1bc41b169cabe28721a58f6535654695c"
 
   url "https://github.com/zyvorai/zyvor-macora/releases/download/v#{version}/Macora-#{version}.dmg"
   name "MACORA"
