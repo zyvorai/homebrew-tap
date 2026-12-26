@@ -6,8 +6,8 @@
 class Macora < Formula
   desc "Explainable Mac network diagnosis: ifconfig-style CLI and terminal workspace"
   homepage "https://zyvorai.github.io/zyvor-macora/"
-  url "https://github.com/zyvorai/zyvor-macora/releases/download/v0.5.2/macora-0.5.2-arm64-apple-darwin.tar.gz"
-  sha256 "91a4db9bc64553e8dddf64f26789aab08babf0e90762c76d9d17a636c98d7062"
+  url "https://github.com/zyvorai/zyvor-macora/releases/download/v0.6.0/macora-0.6.0-arm64-apple-darwin.tar.gz"
+  sha256 "87eb5271ad7fb3c8791f05ee53e6c8d74ae67dd393a78cb06da2f2e018a259f0"
   license :cannot_represent
 
   livecheck do
