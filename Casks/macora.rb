@@ -1,7 +1,8 @@
 # Copyright 2026 Zyvor AI Labs · https://zyvor.dev
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
-# Homebrew cask: MACORA.app (signed and notarized by Apple) plus the macora CLI on PATH. Lives in zyvorai/homebrew-tap.
+# Homebrew cask: MACORA.app (signed and notarized by Apple) plus the macora CLI on PATH.
+# Lives in zyvorai/homebrew-tap.
 # Version and sha256 are filled in by scripts/update-homebrew.sh when a release is published.
 cask "macora" do
   version "0.6.0"
@@ -23,25 +24,10 @@ cask "macora" do
   app "Macora.app"
   # The command line tool ships inside the app bundle.
   binary "#{appdir}/Macora.app/Contents/Resources/macora"
-
-  # The app bundle does not ship completion files, so generate them from the bundled CLI (always the matching version).
-  completion_files = {
-    "zsh"  => "#{HOMEBREW_PREFIX}/share/zsh/site-functions/_macora",
-    "bash" => "#{HOMEBREW_PREFIX}/etc/bash_completion.d/macora",
-    "fish" => "#{HOMEBREW_PREFIX}/share/fish/vendor_completions.d/macora.fish",
-  }
-
-  postflight do
-    cli = "#{appdir}/Macora.app/Contents/Resources/macora"
-    completion_files.each do |shell, path|
-      FileUtils.mkdir_p(File.dirname(path))
-      File.write(path, IO.popen([cli, "completions", shell], &:read))
-    end
-  end
-
-  uninstall_postflight do
-    completion_files.each_value { |path| FileUtils.rm_f(path) }
-  end
+  # The app bundle does not ship completion files, so Homebrew generates them from the bundled CLI
+  # (always the matching version) and removes them on uninstall.
+  generate_completions_from_executable "#{appdir}/Macora.app/Contents/Resources/macora", "completions",
+                                       shells: [:bash, :zsh, :fish]
 
   zap trash: [
     "~/Library/Preferences/dev.zyvor.macora.plist",
