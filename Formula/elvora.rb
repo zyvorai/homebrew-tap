@@ -5,9 +5,9 @@
 class Elvora < Formula
   desc "Apple infrastructure cloud: fleet agent, CLI and FluxVM runner"
   homepage "https://zyvorai.github.io/elvora/"
-  url "https://github.com/zyvorai/elvora/releases/download/v0.6.1/elvora-darwin-arm64.tar.gz"
-  version "0.6.1"
-  sha256 "eb6367b7aba8ee6d64979a90a15b595b8e82e2d3da5b13e57fcf04a404d439f7"
+  url "https://github.com/zyvorai/elvora/releases/download/v0.6.2/elvora-darwin-arm64.tar.gz"
+  version "0.6.2"
+  sha256 "6b3cfaab659fb3c7afe2399a2357ab7c5993b91b2c6f9e67ad4d3adfd0c14b17"
   license :cannot_represent
 
   depends_on arch: :arm64
@@ -28,7 +28,7 @@ class Elvora < Formula
       Point agents that run macos-vm workloads at the FluxVM runner:
         export ELVORA_VM_RUNNER="#{opt_libexec}/elvora-fluxvm-runner"
       FluxVM ≥ 0.4.18 (prefer 0.4.19):
-        brew install zyvorai/tap/fluxvm
+        https://github.com/zyvorai/zyvor-fluxvm#quickstart-on-a-mac
     EOS
   end
 
