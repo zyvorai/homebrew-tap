@@ -13,8 +13,6 @@ The `fluxvm` formula and the prebuilt macOS packages were withdrawn after FluxVM
 
 Already installed with Homebrew? That install gets no more updates. [Install on a Mac with Homebrew](https://github.com/zyvorai/zyvor-fluxvm/blob/main/docs/install-macos.md) is kept as a reference for it.
 
-The Elvora formula's install message still suggests `brew install zyvorai/tap/fluxvm`; use one of the options above instead.
-
 ## Elvora
 
 The formula installs `elvora-agent` and `elvoractl` on your PATH and `elvora-fluxvm-runner` under `$(brew --prefix elvora)/libexec`. The cask installs the menu-bar app. Licensing: [LICENSING](https://github.com/zyvorai/elvora/blob/main/LICENSING.md).

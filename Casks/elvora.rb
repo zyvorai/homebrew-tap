@@ -3,8 +3,8 @@
 
 # Homebrew cask: Elvora.app (menu-bar companion). CLI/agent: Formula/elvora.rb.
 cask "elvora" do
-  version "0.6.1"
-  sha256 "6c99b660ab71121177dba8b047b821a6c5ccc900ecd65efdffeebc5d45a4c359"
+  version "0.6.2"
+  sha256 "508e95707fb98bf213d636bf1296c902d70769a40a77e989a3eb2a0107495354"
 
   url "https://github.com/zyvorai/elvora/releases/download/v#{version}/Elvora-#{version}.dmg"
   name "Elvora"
